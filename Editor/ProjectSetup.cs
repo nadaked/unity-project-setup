@@ -69,6 +69,7 @@ namespace Nadaked.ProjectSetup.Editor
                 "Scripts",
                 "Editor",
                 "ScriptableObjects",
+                "Shaders",
                 "Animations"
             );
 

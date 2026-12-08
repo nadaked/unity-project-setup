@@ -45,7 +45,7 @@ https://github.com/nadaked/unity-project-setup.git
 To install a specific release:
 
 ```text
-https://github.com/nadaked/unity-project-setup.git#v1.0.1
+https://github.com/nadaked/unity-project-setup.git#v1.1.0
 ```
 
 ### Install as a local package
@@ -91,6 +91,7 @@ Assets
     ├── ScriptableObjects
     ├── Scripts
     ├── Settings
+    ├── Shaders
     └── Textures
 ```
 
