@@ -12,7 +12,7 @@ Instead of recreating the same folder structure, installing packages manually, i
 * Removes Unity template files such as `Readme.asset` and `TutorialInfo`
 * Installs commonly used Unity packages
 * Imports TextMesh Pro Essential Resources
-* Provides three independent setup actions
+* Provides project-setup actions and a hierarchy creation tool
 
 ## Requirements
 
@@ -45,7 +45,7 @@ https://github.com/nadaked/unity-project-setup.git
 To install a specific release:
 
 ```text
-https://github.com/nadaked/unity-project-setup.git#v1.1.0
+https://github.com/nadaked/unity-project-setup.git#v1.2.0
 ```
 
 ### Install as a local package
@@ -68,7 +68,7 @@ After installation, open:
 Tools → Setup
 ```
 
-The package adds three separate setup commands.
+The package adds setup commands and a hierarchy creation tool.
 
 ### Create Folders
 
@@ -132,6 +132,14 @@ Imports TextMesh Pro Essential Resources by executing Unity's built-in TextMesh 
 
 If the resources are already present, the operation is skipped.
 
+### Create Hierarchy
+
+```text
+Tools → Setup → Create Hierarchy...
+```
+
+Paste an indented hierarchy or a tree using `├──`, `└──`, and `│` characters. The tool creates all listed GameObjects below the selected parent (or at the scene root when no parent is selected). Objects created under a Canvas use `RectTransform` automatically.
+
 ## Package Structure
 
 ```text
@@ -141,6 +149,7 @@ com.nadaked.project-setup
 ├── CHANGELOG.md
 ├── LICENSE
 └── Editor
+    ├── HierarchyCreatorWindow.cs
     ├── ProjectSetup.cs
     └── Nadaked.ProjectSetup.Editor.asmdef
 ```

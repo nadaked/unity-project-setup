@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-10
+
+### Added
+
+- Added `Tools → Setup → Create Hierarchy...` for creating a GameObject hierarchy from pasted tree text.
+
 ## [1.1.0] - 2026-12-08
 
 ### Added
@@ -73,7 +79,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 * Added Editor-only assembly definition
 * Added local and Git-based Unity Package Manager support
 
-[Unreleased]: https://github.com/nadaked/unity-project-setup/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/nadaked/unity-project-setup/compare/v1.2.0...HEAD
+[1.2.0]: https://github.com/nadaked/unity-project-setup/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/nadaked/unity-project-setup/compare/v1.0.2...v1.1.0
 [1.0.2]: https://github.com/nadaked/unity-project-setup/compare/v1.0.1...v1.0.2
 [1.0.1]: https://github.com/nadaked/unity-project-setup/compare/v1.0.0...v1.0.1
